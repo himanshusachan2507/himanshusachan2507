@@ -5,7 +5,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=230&section=header&text=Himanshu%20Sachan&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20Developer%20%7C%20Backend%20Developer%20%7C%20API%20Developer&descAlignY=58&descSize=18" width="100%" />
 </p>
 
-<h1 align="center">👋 Hi, I'm Himanshu Sachan</h1>
+<h1 align="center"> Hi, I'm Himanshu Sachan</h1>
 
 <h3 align="center">
   Full Stack Developer | Backend Developer | API Developer
@@ -30,40 +30,40 @@
 ---
 
 <!-- ===================== ABOUT ===================== -->
-# 🚀 About Me
+#  About Me
 
 > Passionate Software Developer focused on building **scalable backend systems** and **modern full stack applications**.
 
 I enjoy developing production-ready applications, designing REST APIs, optimizing databases, and solving real-world engineering problems through clean and maintainable code.
 
-- 🔭 Backend-Focused Full Stack Developer
-- 🔐 Building scalable & secure web applications
-- 🏗️ Interested in System Design & Architecture
-- ⚡ Focused on Performance Optimization
-- 🔑 Authentication • APIs • Admin Systems
-- 🧼 Clean Code & Modern Development Practices
+-  Backend-Focused Full Stack Developer
+-  Building scalable & secure web applications
+-  Interested in System Design & Architecture
+-  Focused on Performance Optimization
+-  Authentication • APIs • Admin Systems
+-  Clean Code & Modern Development Practices
 
 ---
 
 <!-- ===================== TECH STACK ===================== -->
-# 🛠️ Tech Stack
+#  Tech Stack
 
-<h3>⚙️ Backend Development</h3>
+<h3> Backend Development</h3>
 <p>
-  <img src="https://skillicons.dev/icons?i=java,spring,nodejs,express,php&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=java,spring,nodejs,express&theme=dark" />
 </p>
 
-<h3>🎨 Frontend Development</h3>
+<h3> Frontend Development</h3>
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap&theme=dark" />
 </p>
 
-<h3>🗄️ Database Systems</h3>
+<h3> Database Systems</h3>
 <p>
   <img src="https://skillicons.dev/icons?i=mysql,mongodb,redis&theme=dark" />
 </p>
 
-<h3>🧰 Tools & Technologies</h3>
+<h3> Tools & Technologies</h3>
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" />
 </p>
@@ -71,34 +71,34 @@ I enjoy developing production-ready applications, designing REST APIs, optimizin
 ---
 
 <!-- ===================== WHAT I BUILD ===================== -->
-# 💡 What I Build
+#  What I Build
 
 <table>
   <tr>
-    <td>⚙️ Scalable Backend Systems</td>
-    <td>🔌 RESTful APIs</td>
-    <td>🌐 Full Stack Web Applications</td>
+    <td> Scalable Backend Systems</td>
+    <td> RESTful APIs</td>
+    <td> Full Stack Web Applications</td>
   </tr>
   <tr>
-    <td>🔐 Secure Authentication Systems</td>
-    <td>📊 Admin Dashboards</td>
-    <td>🗃️ Database-Driven Platforms</td>
+    <td> Secure Authentication Systems</td>
+    <td> Admin Dashboards</td>
+    <td> Database-Driven Platforms</td>
   </tr>
   <tr>
-    <td>📱 Modern Responsive UI</td>
-    <td colspan="2">🧱 Clean & Maintainable Architectures</td>
+    <td> Modern Responsive UI</td>
+    <td colspan="2"> Clean & Maintainable Architectures</td>
   </tr>
 </table>
 
 ---
 
 <!-- ===================== PROJECTS ===================== -->
-# 📂 Featured Projects
+#  Featured Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🌟 Personal Portfolio Website</h3>
+      <h3> Personal Portfolio Website</h3>
       Modern responsive portfolio showcasing projects, skills, and development work.
       <br><br>
       <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" />
@@ -106,7 +106,7 @@ I enjoy developing production-ready applications, designing REST APIs, optimizin
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
     </td>
     <td width="50%" valign="top">
-      <h3>🔐 Secure Admin Dashboard</h3>
+      <h3> Secure Admin Dashboard</h3>
       Authentication-based admin system with CRUD operations and role-based management.
       <br><br>
       <img src="https://img.shields.io/badge/Auth-Secure-success?style=flat-square" />
@@ -115,14 +115,14 @@ I enjoy developing production-ready applications, designing REST APIs, optimizin
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>📬 Contact Form System</h3>
+      <h3> Contact Form System</h3>
       Backend-integrated contact system with database storage and validation.
       <br><br>
       <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
       <img src="https://img.shields.io/badge/Validation-Enabled-success?style=flat-square" />
     </td>
     <td width="50%" valign="top">
-      <h3>📈 Analytics Dashboard</h3>
+      <h3> Analytics Dashboard</h3>
       Search, filter, export CSV, and data visualization dashboard system.
       <br><br>
       <img src="https://img.shields.io/badge/Charts-Data%20Viz-orange?style=flat-square" />
@@ -134,7 +134,7 @@ I enjoy developing production-ready applications, designing REST APIs, optimizin
 ---
 
 <!-- ===================== LEARNING ===================== -->
-# 🌱 Currently Learning
+#  Currently Learning
 
 <p>
   <img src="https://img.shields.io/badge/System%20Design-6e40c9?style=for-the-badge" />
@@ -147,26 +147,30 @@ I enjoy developing production-ready applications, designing REST APIs, optimizin
 ---
 
 <!-- ===================== CONNECT ===================== -->
-# 🤝 Connect With Me
+#  Connect With Himanshu
 
 <p align="left">
   <a href="https://www.linkedin.com/in/himanshu-sachan7267" target="_blank">
     <img align="center" src="https://skillicons.dev/icons?i=linkedin" height="40" />
   </a>
   &nbsp;
-  <a href="mailto:your-email@gmail.com">
+  <a href="mailto:your-ashusingh7355@gmail.com">
     <img align="center" src="https://skillicons.dev/icons?i=gmail" height="40" />
   </a>
   &nbsp;
   <a href="https://github.com/himanshusachan2507">
     <img align="center" src="https://skillicons.dev/icons?i=github" height="40" />
   </a>
+  &nbsp;     
+    <a href="http://himanshusachan.netlify.app/">
+    <img align="center" src="https://skillicons.dev/icons?i=portfolio" height="40" />
+  </a>
 </p>
 
 ---
 
 <!-- ===================== STATS ===================== -->
-# 📊 GitHub Stats
+#  GitHub Stats
 
 <p align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=himanshusachan2507&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
@@ -175,7 +179,7 @@ I enjoy developing production-ready applications, designing REST APIs, optimizin
 
 ---
 
-# 🔥 GitHub Streak
+#  GitHub Streak
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=himanshusachan2507&theme=tokyonight&hide_border=true" />
@@ -183,7 +187,7 @@ I enjoy developing production-ready applications, designing REST APIs, optimizin
 
 ---
 
-# 🏆 GitHub Trophies
+#  GitHub Trophies
 
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=himanshusachan2507&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" />
@@ -191,7 +195,7 @@ I enjoy developing production-ready applications, designing REST APIs, optimizin
 
 ---
 
-# 📈 Contribution Graph
+#  Contribution Graph
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=himanshusachan2507&theme=tokyo-night&hide_border=true" />
@@ -200,13 +204,13 @@ I enjoy developing production-ready applications, designing REST APIs, optimizin
 ---
 
 <!-- ===================== MINDSET ===================== -->
-# 🧠 Developer Mindset
+#  Developer Mindset
 
 ```javascript
 const himanshu = {
   role: "Full Stack Developer",
-  backend: ["Java", "Spring Boot", "Node.js", "PHP"],
-  frontend: ["JavaScript", "HTML", "CSS", "Bootstrap"],
+  backend: ["Java", "Spring Boot", "Node.js"],
+  frontend: ["JavaScript", "HTML", "Nest JS", "React"],
   database: ["MySQL", "MongoDB"],
   focus: ["Scalable Systems", "REST APIs", "Performance"],
   mindset: "Build • Learn • Optimize • Repeat"
@@ -216,7 +220,7 @@ const himanshu = {
 ---
 
 <h3 align="center">
-  ⭐ If you like my work, consider following me and checking out my repositories ⭐
+   If you like my work, consider following me and checking out my repositories 
 </h3>
 
 <!-- ===================== FOOTER ===================== -->
