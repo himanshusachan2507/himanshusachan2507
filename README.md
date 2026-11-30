@@ -85,12 +85,12 @@ DevForge AI is my biggest project, built as a modern, production-ready platform 
 
 ### Backend Development
 <p>
-  <img src="https://skillicons.dev/icons?i=java,spring,nodejs,express,php&theme=dark" alt="Backend" />
+  <img src="https://skillicons.dev/icons?i=java,spring,nodejs,express&theme=dark" alt="Backend" />
 </p>
 
 ### Frontend Development
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap&theme=dark" alt="Frontend" />
+  <img src="https://skillicons.dev/icons?i=html5,css3,js,es6,bootstrap,react&theme=dark" alt="Frontend" />
 </p>
 
 ### Database Systems
@@ -211,23 +211,15 @@ DevForge AI is my biggest project, built as a modern, production-ready platform 
 
 ---
 
-# Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=himanshusachan2507&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
-</p>
-
----
-
 # Developer Mindset
 
 ```javascript
 const himanshu = {
   role: "Full Stack Developer",
   flagshipProject: "DevForge AI (Windows, Android, iOS)",
-  backend: ["Java", "Spring Boot", "Node.js", "PHP"],
+  backend: ["Java", "Spring Boot", "Node.js"],
   frontend: ["JavaScript", "HTML", "CSS", "Bootstrap"],
-  database: ["MySQL", "MongoDB"],
+  database: ["MySQL", "MongoDB", "Radis"],
   focus: ["Scalable Systems", "REST APIs", "Performance"],
   portfolio: "http://himanshusachan.netlify.app/",
   email: "ashusingh7355@gmail.com",
