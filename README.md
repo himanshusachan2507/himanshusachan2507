@@ -9,7 +9,7 @@
   />
 </p>
 
-<h1 align="center">Himanshu Sachan</h1>
+<!-- <h1 align="center">Himanshu Sachan</h1> -->
 
 <p align="center">
   <strong>Full-Stack Software Developer</strong>
