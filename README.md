@@ -107,7 +107,7 @@
 | :--- | :--- | :--- |
 | **DevForge AI** | React streaming UI, background jobs, vector search, and role-based access | [Launch app](https://devforge-ai.netlify.app/) |
 | **AFH Connection** | Production debugging, AJAX updates, and PHP/jQuery maintenance | [Visit platform](https://afhconnection.com/) |
-| **Personal Portfolio** | Real-time chat, OAuth, payment verification, and deployment | [View portfolio](https://himanshusachan.netlify.app/) |
+| **Personal Portfolio** | Project demos, an AI assistant, real-time stranger chat, and service booking | [View portfolio](https://himanshusachan.netlify.app/) |
 
 ---
 
@@ -373,11 +373,29 @@ A GitHub codebase assistant that indexes repositories and streams answers with f
 
 ### Personal Portfolio Website
 
-A full-stack portfolio with real-time chat, Google sign-in, and payment verification.
+A full-stack portfolio with public project demos, certifications, a résumé download and email request, an AI assistant, and real-time stranger chat. It also includes a service-booking flow with Razorpay payment verification.
 
 **Stack:** Node.js · Express.js · Socket.IO · MySQL · Render · Netlify
 
 [Open the portfolio](https://himanshusachan.netlify.app/)
+
+**Explore the portfolio:** [Projects](https://himanshusachan.netlify.app/#projects) · [Certificates](https://himanshusachan.netlify.app/#certificates) · [AI Assistant & Stranger Chat](https://himanshusachan.netlify.app/#chat) · [Book a Service](https://himanshusachan.netlify.app/#hire)
+
+**Public tools:** [IP & Network Info](https://himanshusachan.netlify.app/tools) · [Live Code Editor](https://himanshusachan.netlify.app/collab)
+
+<details>
+<summary><strong>Six more projects featured on the portfolio</strong></summary>
+
+| Project | Link |
+| :--- | :--- |
+| Hospital Management System | [Source code](https://github.com/himanshusachan2507/Hospital-Management-System-HMS-) |
+| QR Code Generator | [Live demo](https://himanshusachanqr.netlify.app/) |
+| PieChat | [Source code](https://github.com/himanshusachan2507/Piechat-App) |
+| Currency Converter | [Live demo](https://himanshusachancurrencyconverter.netlify.app) |
+| ATS Resume Checker | [Live demo](https://himanshusachanatsscore.netlify.app/) |
+| Weather App | [Live demo](https://himanshusachanweather.netlify.app) |
+
+</details>
 
 <p>
   <img
@@ -497,11 +515,11 @@ Data visualization with search, filters, and CSV export.
 
 - Responsive pages showcase projects, skills and experience.
 - A Node.js and Express.js API handles backend features.
-- Socket.IO supports real-time chat.
+- Socket.IO supports real-time stranger chat with selectable conversation modes.
 - Google OAuth handles sign-in.
-- Groq powers the chat assistant.
+- Groq powers Himanshu AI, which has its own chat mode alongside Stranger Chat.
 - Razorpay signatures are verified before confirming payment.
-- MySQL stores application data.
+- MySQL stores application data. The frontend also provides a contact form and a résumé email request.
 - GitHub changes trigger deployments to Render and Netlify.
 
 ### Adult Family Home Connection
